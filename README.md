@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Hi there, I'm Ediga Sunil 👋<br><br>I'm a Computer Science and Engineering student at Annamacharya Institute of Technology & Sciences, Tirupati, with a strong interest in Software Development, Artificial Intelligence, and Cloud Computing. I enjoy solving real-world problems through technology and continuously improving my programming and problem-solving skills.<br><br>💻 Technical Skills<br><br>- Languages: Java, Python, C, SQL<br>- Web: HTML, CSS, JavaScript<br>- Frameworks & Tools: Django, Streamlit, Git, GitHub, VS Code<br>- Cloud & Platforms: AWS, Google Cloud, Salesforce<br>- Databases: MySQL<br>- Core CS: Data Structures & Algorithms, Operating Systems, Computer Networks<br><br>🚀 Projects<br><br>- 🏥 HealthAI: AI-powered healthcare chatbot using Python, Streamlit, and IBM Granite LLM for symptom analysis and health guidance.<br>- 🌱 Plant AI: CNN-based plant disease detection system with Grad-CAM visualizations, Django, and Generative AI for diagnosis and treatment recommendations.<br><br>🏆 Achievements<br><br>- Qualified for Stage 2 of the Virtusa Jatayuvu Hackathon Season 5 by developing an AI-powered online assessment proctoring system.<br>- Achieved a 100/100 score in the EY Global Hackathon for building an AI-based Loan Assistant.<br><br>🌱 I'm currently expanding my knowledge in Full-Stack Development, Artificial Intelligence, Cloud Technologies, and System Design while solving coding challenges on LeetCode.<br><br>📫 Let's Connect!<br>I'm always open to collaborating on interesting projects, contributing to open source, and learning from the developer community.
 
-<!--
-**edigasunil/edigasunil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ediga-sunil-6583ab287?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=edigasunil&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=edigasunil&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=edigasunil&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=edigasunil&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
